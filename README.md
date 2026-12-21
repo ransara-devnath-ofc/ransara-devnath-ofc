@@ -2,63 +2,75 @@
 
 <a href="https://ransara-devnath.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Ransara Devnath — Full-Stack Systems & AI Engineer" src="./assets/header-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-animated.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-animated-light.svg" />
+    <img alt="Ransara Devnath — Full-Stack Systems & AI Engineer" src="./assets/hero-animated.svg" width="100%" />
   </picture>
 </a>
 
+<img src="https://komarev.com/ghpvc/?username=ransara-devnath-ofc&label=Profile+views&color=38bdf8&style=flat-square" alt="Profile views" />&nbsp;
+<a href="https://ransara-devnath.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-7c3aed?style=flat-square&logo=vercel&logoColor=white&labelColor=161b22" alt="Portfolio" /></a>&nbsp;
+<a href="https://www.npmjs.com/package/ranux-fetcher"><img src="https://img.shields.io/badge/NPM-ranux--fetcher-38bdf8?style=flat-square&logo=npm&logoColor=white&labelColor=161b22" alt="ranux-fetcher" /></a>&nbsp;
+<a href="https://ransgpt-v3-ai.netlify.app/"><img src="https://img.shields.io/badge/AI-RansGPT-a855f7?style=flat-square&logo=openai&logoColor=white&labelColor=161b22" alt="RansGPT AI" /></a>
+
 <br/><br/>
 
-<a href="https://ransara-devnath.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ransara--devnath.vercel.app-1a73e8?style=flat-square&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>&nbsp;
-<a href="https://www.npmjs.com/package/ranux-fetcher"><img src="https://img.shields.io/badge/NPM-ranux--fetcher-0d1117?style=flat-square&logo=npm&logoColor=CB3837&labelColor=161b22" alt="ranux-fetcher on NPM" /></a>&nbsp;
-<a href="https://ransgpt-v3-ai.netlify.app/"><img src="https://img.shields.io/badge/Live_App-RansGPT_AI-0d1117?style=flat-square&logo=openai&logoColor=white&labelColor=161b22" alt="RansGPT AI" /></a>&nbsp;
-<a href="https://linkedin.com/in/ransara-devnath"><img src="https://img.shields.io/badge/LinkedIn-ransara--devnath-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=161b22" alt="LinkedIn" /></a>&nbsp;
-<a href="mailto:ransaramax87@gmail.com"><img src="https://img.shields.io/badge/Email-ransaramax87@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161b22" alt="Email" /></a>
+<img src="./assets/coding-scene.gif" width="100%" alt="Ransara Devnath Night Coding Setup" />
 
 </div>
 
 <br/>
 
-### Overview
+## 📌 About Me
 
-I am a **16-year-old software engineer** based in **Matara, Sri Lanka**, focused on building reliable web infrastructure, developer tooling, and AI-powered applications. My work centers on clean system architecture, low-overhead runtimes, and interfaces engineered for speed and clarity.
-
-| Focus Area | Engineering Scope |
-| :--- | :--- |
-| **HTTP & Web Infrastructure** | Anti-bot request orchestration, memory-safe media streaming, and pure-JavaScript tooling built for serverless and constrained environments. |
-| **AI Application Systems** | Real-time LLM interfaces, modular prompt/agent pipelines, and low-latency API integrations. |
-| **Frontend Architecture** | Component-driven Next.js and React applications with strong TypeScript foundations, responsive layouts, and measured motion design. |
-| **Current Research** | Applied Machine Learning fundamentals and scalable edge network architectures. |
+- I'm a **16-year-old Full-Stack & AI Engineer** from **Matara, Sri Lanka 🇱🇰** specializing in clean architecture and high-performance interfaces.
+- I build resilient open-source developer tools, anti-bot HTTP engines (`ranux-fetcher`), and real-time AI applications.
+- Currently diving deeper into **Applied Machine Learning**, **LLM Agent Systems**, and **Scalable Edge Networks**.
 
 <br/>
 
-### Selected Open Source & Engineering Work
+<img src="./assets/divider-animated.svg" width="100%" alt="Divider" />
+
+<br/>
+
+## ⚡ Tech Stack & Coding Languages
+
+<div align="center">
+  <img src="./assets/tech-stack-animated.svg" width="100%" alt="Animated Coding Languages & Tech Stack" />
+</div>
+
+<br/>
+
+<img src="./assets/divider-animated.svg" width="100%" alt="Divider" />
+
+<br/>
+
+## 🚀 Featured Open Source & Projects
 
 > [!IMPORTANT]
-> #### [`ranux-fetcher`](https://www.npmjs.com/package/ranux-fetcher) — Resilient Anti-Bot HTTP & Scraping Client
+> ### 📦 [`ranux-fetcher`](https://www.npmjs.com/package/ranux-fetcher) — Anti-Bot HTTP & Scraping Client
 >
-> A drop-in replacement for Axios and `got-scraping` engineered with intelligent context injection for high-reliability data extraction.
+> A drop-in replacement for Axios and `got-scraping` with intelligent context injection, built for reliability and speed.
 >
-> - **WAF & Challenge Mitigation:** Engineered for reliable handling across Turnstile, DataDome, and Cloudflare-protected endpoints.
-> - **Built-in DOM Parsing & Safe Streaming:** Ships with an integrated Cheerio parser (`res.$()`) and OOM-safe media stream handling.
-> - **Zero Native Binaries:** 100% pure JavaScript implementation that runs reliably across Serverless runtimes and Termux.
+> - 🛡️ **WAF & Challenge Mitigation:** Built to handle Turnstile, DataDome, and Cloudflare-protected endpoints.
+> - 🧠 **Built-in Cheerio Parser & OOM-Safe Streams:** Native DOM parsing (`res.$()`) with memory-safe media streaming.
+> - ⚡ **100% Pure JavaScript:** Zero native binaries — runs smoothly on Serverless runtimes and Termux.
 >
-> <a href="https://www.npmjs.com/package/ranux-fetcher"><img src="https://img.shields.io/npm/v/ranux-fetcher?style=flat-square&label=version&color=1a73e8&labelColor=0d1117&logo=npm&logoColor=white" alt="NPM Version" /></a>&nbsp;
-> <a href="https://www.npmjs.com/package/ranux-fetcher"><img src="https://img.shields.io/npm/dt/ranux-fetcher?style=flat-square&label=downloads&color=34a853&labelColor=0d1117" alt="NPM Downloads" /></a>
+> <a href="https://www.npmjs.com/package/ranux-fetcher"><img src="https://img.shields.io/npm/v/ranux-fetcher?style=flat-square&label=version&color=38bdf8&labelColor=161b22&logo=npm&logoColor=white" alt="NPM Version" /></a>&nbsp;
+> <a href="https://www.npmjs.com/package/ranux-fetcher"><img src="https://img.shields.io/npm/dt/ranux-fetcher?style=flat-square&label=downloads&color=a855f7&labelColor=161b22" alt="NPM Downloads" /></a>
 
 <br/>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://ransgpt-v3-ai.netlify.app/">RansGPT AI</a></h4>
-      <p>Real-time conversational AI web application featuring modular architecture, custom assistant workflows, and seamless OpenAI API integration.</p>
+      <h4>🤖 <a href="https://ransgpt-v3-ai.netlify.app/">RansGPT AI</a></h4>
+      <p>Real-time conversational AI web app with custom modules, smooth UX, and seamless OpenAI API integration.</p>
       <p><sub><code>React</code> · <code>OpenAI</code> · <code>Tailwind CSS</code> · <code>Node.js</code></sub></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://ransara-devnath.vercel.app/">Developer Portfolio</a></h4>
-      <p>Personal engineering showcase designed for fast load performance, responsive typography, dark/light theming, and subtle Framer Motion transitions.</p>
+      <h4>🌐 <a href="https://ransara-devnath.vercel.app/">Developer Portfolio</a></h4>
+      <p>Modern developer portfolio built with fluid Framer Motion animations, dark mode, and edge-fast performance.</p>
       <p><sub><code>Next.js</code> · <code>Tailwind CSS</code> · <code>Framer Motion</code> · <code>Vercel</code></sub></p>
     </td>
   </tr>
@@ -66,28 +78,11 @@ I am a **16-year-old software engineer** based in **Matara, Sri Lanka**, focused
 
 <br/>
 
-### Technical Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages** | `TypeScript` · `JavaScript (ESNext)` · `Python` · `HTML5` · `CSS3` |
-| **Frontend & UI** | `Next.js` · `React` · `Tailwind CSS` · `Framer Motion` · `Figma` |
-| **Backend & Data** | `Node.js` · `Express` · `PostgreSQL` · `MongoDB` |
-| **Infrastructure & Tools** | `Git` · `GitHub Actions` · `Vercel` · `Netlify` · `VS Code` |
+<img src="./assets/divider-animated.svg" width="100%" alt="Divider" />
 
 <br/>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,nodejs,express,postgres,mongodb,git,github,vercel,netlify,figma,vscode,html,css&theme=dark&perline=9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,nodejs,express,postgres,mongodb,git,github,vercel,netlify,figma,vscode,html,css&theme=light&perline=9" />
-    <img alt="Technical Stack Icons" src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,nodejs,express,postgres,mongodb,git,github,vercel,netlify,figma,vscode,html,css&theme=dark&perline=9" />
-  </picture>
-</div>
-
-<br/>
-
-### Contribution Activity
+## 🐍 Contribution Activity
 
 <div align="center">
   <picture>
@@ -99,23 +94,19 @@ I am a **16-year-old software engineer** based in **Matara, Sri Lanka**, focused
 
 <br/>
 
-### Connect
+## 🤝 Let's Connect
 
-Open to technical collaborations, open-source engineering discussions, and building impactful products.
-
-<div align="left">
-  <a href="mailto:ransaramax87@gmail.com"><img src="https://img.shields.io/badge/Email-ransaramax87@gmail.com-1a73e8?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>&nbsp;
-  <a href="https://linkedin.com/in/ransara-devnath"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://twitter.com/ransara_dev"><img src="https://img.shields.io/badge/X_/_Twitter-@ransara__dev-1DA1F2?style=flat-square&logo=twitter&logoColor=white&labelColor=0d1117" alt="Twitter" /></a>&nbsp;
-  <a href="https://wa.me/message/XQZHYHBQ3E47I1"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=flat-square&logo=whatsapp&logoColor=white&labelColor=0d1117" alt="WhatsApp" /></a>
+<div align="center">
+  <a href="mailto:ransaramax87@gmail.com"><img src="https://img.shields.io/badge/Email-ransaramax87@gmail.com-7c3aed?style=flat-square&logo=gmail&logoColor=white&labelColor=161b22" alt="Email" /></a>&nbsp;
+  <a href="https://linkedin.com/in/ransara-devnath"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=161b22" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://twitter.com/ransara_dev"><img src="https://img.shields.io/badge/Twitter-@ransara__dev-1DA1F2?style=flat-square&logo=twitter&logoColor=white&labelColor=161b22" alt="Twitter" /></a>&nbsp;
+  <a href="https://wa.me/message/XQZHYHBQ3E47I1"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=flat-square&logo=whatsapp&logoColor=white&labelColor=161b22" alt="WhatsApp" /></a>
 </div>
 
 <br/>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img alt="Ransara Devnath Footer" src="./assets/footer-dark.svg" width="100%" />
-  </picture>
+  <img src="./assets/divider-animated.svg" width="100%" alt="Divider" />
+  <br/><br/>
+  <sub>© 2026 Ransara Devnath · Engineered with clarity, creativity, and curiosity.</sub>
 </div>
