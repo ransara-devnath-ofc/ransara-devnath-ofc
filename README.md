@@ -45,6 +45,30 @@
 
 <br/>
 
+## 🕹️ Play Tic-Tac-Toe Against My GitHub Bot!
+
+<!-- TICTACTOE:START -->
+<p align="center">🟢 <strong>Your turn!</strong> Click any numbered square below to drop <strong>❌</strong> against <strong>Ranux Bot (⭕)</strong>.</p>
+
+<div align="center">
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
+| :---: | :---: | :---: |
+| [` 1 `](https://github.com/ransara-devnath-ofc/ransara-devnath-ofc/issues/new?title=tictactoe:move:1&body=Just+click+%22Submit+new+issue%22+to+place+your+%E2%9D%8C+on+square+1!) | [` 2 `](https://github.com/ransara-devnath-ofc/ransara-devnath-ofc/issues/new?title=tictactoe:move:2&body=Just+click+%22Submit+new+issue%22+to+place+your+%E2%9D%8C+on+square+2!) | [` 3 `](https://github.com/ransara-devnath-ofc/ransara-devnath-ofc/issues/new?title=tictactoe:move:3&body=Just+click+%22Submit+new+issue%22+to+place+your+%E2%9D%8C+on+square+3!) |
+| [` 4 `](https://github.com/ransara-devnath-ofc/ransara-devnath-ofc/issues/new?title=tictactoe:move:4&body=Just+click+%22Submit+new+issue%22+to+place+your+%E2%9D%8C+on+square+4!) | [` 5 `](https://github.com/ransara-devnath-ofc/ransara-devnath-ofc/issues/new?title=tictactoe:move:5&body=Just+click+%22Submit+new+issue%22+to+place+your+%E2%9D%8C+on+square+5!) | [` 6 `](https://github.com/ransara-devnath-ofc/ransara-devnath-ofc/issues/new?title=tictactoe:move:6&body=Just+click+%22Submit+new+issue%22+to+place+your+%E2%9D%8C+on+square+6!) |
+| [` 7 `](https://github.com/ransara-devnath-ofc/ransara-devnath-ofc/issues/new?title=tictactoe:move:7&body=Just+click+%22Submit+new+issue%22+to+place+your+%E2%9D%8C+on+square+7!) | [` 8 `](https://github.com/ransara-devnath-ofc/ransara-devnath-ofc/issues/new?title=tictactoe:move:8&body=Just+click+%22Submit+new+issue%22+to+place+your+%E2%9D%8C+on+square+8!) | [` 9 `](https://github.com/ransara-devnath-ofc/ransara-devnath-ofc/issues/new?title=tictactoe:move:9&body=Just+click+%22Submit+new+issue%22+to+place+your+%E2%9D%8C+on+square+9!) |
+
+<sub>Fresh board — be the first to play! · Scoreboard: <b>Humans 0</b> · <b>Bot 0</b> · <b>Draws 0</b> · <a href="https://github.com/ransara-devnath-ofc/ransara-devnath-ofc/issues/new?title=tictactoe:reset&body=Just+click+%22Submit+new+issue%22+to+start+a+fresh+game!">🔄 New Game</a></sub>
+
+</div>
+<!-- TICTACTOE:END -->
+
+<br/>
+
+<img src="./assets/divider-animated.svg" width="100%" alt="Divider" />
+
+<br/>
+
 ## 🚀 Featured Open Source & Projects
 
 > [!IMPORTANT]
@@ -82,15 +106,43 @@
 
 <br/>
 
-## 🐍 Contribution Activity
+## 🎮 GitHub Actions Arcade Zone
 
 <div align="center">
+
+#### 👻 Pac-Man Eating My Commits
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph game" src="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/pacman-contribution-graph-dark.svg" />
+</picture>
+
+<br/><br/>
+
+#### 🐍 Neon Snake Eating My Commits
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+<br/>
+
+<details>
+  <summary><b>🧱 Click to reveal Bonus Arcade Game: Breakout Smashing My Commits!</b></summary>
+  <br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/breakout-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/breakout-contribution-graph.svg" />
+    <img alt="Breakout contribution graph game" src="https://raw.githubusercontent.com/ransara-devnath-ofc/ransara-devnath-ofc/output/breakout-contribution-graph-dark.svg" />
   </picture>
+</details>
+
 </div>
+
+<br/>
+
+<img src="./assets/divider-animated.svg" width="100%" alt="Divider" />
 
 <br/>
 
