@@ -1,1 +1,48 @@
+name: Generate Arcade Contribution Games
 
+on:
+  schedule:
+    # Runs daily at 00:00 UTC (05:30 SLST)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: arcade-contributions-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Build Pac-Man, Breakout & Snake SVGs
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Generate Pac-Man & Breakout contribution games
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ransara-devnath-ofc
+          games: "pacman,breakout"
+          hide_month_labels: "false"
+
+      - name: Generate Neon Snake contribution game
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ransara-devnath-ofc
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#7c3aed&color_dots=#ebedf0,#ddd6fe,#c4b5fd,#a78bfa,#7c3aed
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#38bdf8&color_dots=#161b22,#2e1065,#581c87,#9333ea,#c084fc
+        env:
+          GITHUB_TOKEN: ${{ secrets.SNAKE_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Deploy all arcade SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4.0.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.SNAKE_TOKEN || secrets.GITHUB_TOKEN }}
