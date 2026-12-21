@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 355" width="900" height="355" role="img" aria-label="Animated Coding Languages &amp; Tech Stack">
+  <defs>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="neonBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .cat {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 11px;
+        font-weight: 700;
+        fill: #8b949e;
+        letter-spacing: 1.4px;
+      }
+      .pill-bg {
+        fill: #161b22;
+        stroke: #30363d;
+        stroke-width: 1.1;
+      }
+      .pill-txt {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        fill: #e6edf3;
+      }
+      .pill-tag {
+        font-family: "SFMono-Regular", Consolas, monospace;
+        font-size: 10.5px;
+        font-weight: 700;
+      }
+      @keyframes waveFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4.5px); }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.82); }
+      }
+      @keyframes beamSlide {
+        0% { transform: translateX(-320px); }
+        100% { transform: translateX(960px); }
+      }
+      .p { animation: waveFloat 3.4s ease-in-out infinite; }
+      .d1 { animation-delay: 0.0s; }
+      .d2 { animation-delay: 0.22s; }
+      .d3 { animation-delay: 0.44s; }
+      .d4 { animation-delay: 0.66s; }
+      .d5 { animation-delay: 0.88s; }
+      .dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: dotPulse 2.4s ease-in-out infinite;
+      }
+      .beam { animation: beamSlide 4.2s linear infinite; }
+    </style>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="353" rx="16" />
+    </clipPath>
+  </defs>
+
+  <!-- Main Glass Container -->
+  <rect x="1" y="1" width="898" height="353" rx="16" fill="url(#bgCard)" stroke="#30363d" stroke-width="1.2" />
+
+  <!-- Animated Top Neon Beam -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="900" height="2.5" fill="#21262d" />
+    <rect x="0" y="0" width="260" height="2.5" fill="url(#sweep)" class="beam" />
+  </g>
+
+  <!-- Row 1: Core Languages -->
+  <text x="32" y="38" class="cat">LANGUAGES</text>
+
+  <g class="p d1">
+    <rect x="32" y="50" width="156" height="40" rx="10" class="pill-bg" />
+    <rect x="44" y="60" width="22" height="20" rx="5" fill="#3178C6" />
+    <text x="55" y="74" text-anchor="middle" class="pill-tag" fill="#ffffff">TS</text>
+    <text x="76" y="75" class="pill-txt">TypeScript</text>
+    <circle cx="174" cy="70" r="3" fill="#3178C6" class="dot" />
+  </g>
+
+  <g class="p d2">
+    <rect x="202" y="50" width="156" height="40" rx="10" class="pill-bg" />
+    <rect x="214" y="60" width="22" height="20" rx="5" fill="#F7DF1E" />
+    <text x="225" y="74" text-anchor="middle" class="pill-tag" fill="#0d1117">JS</text>
+    <text x="246" y="75" class="pill-txt">JavaScript</text>
+    <circle cx="344" cy="70" r="3" fill="#F7DF1E" class="dot" />
+  </g>
+
+  <g class="p d3">
+    <rect x="372" y="50" width="144" height="40" rx="10" class="pill-bg" />
+    <rect x="384" y="60" width="22" height="20" rx="5" fill="#3776AB" />
+    <text x="395" y="74" text-anchor="middle" class="pill-tag" fill="#FFD43B">PY</text>
+    <text x="416" y="75" class="pill-txt">Python</text>
+    <circle cx="502" cy="70" r="3" fill="#3776AB" class="dot" />
+  </g>
+
+  <g class="p d4">
+    <rect x="530" y="50" width="144" height="40" rx="10" class="pill-bg" />
+    <rect x="542" y="60" width="22" height="20" rx="5" fill="#E34F26" />
+    <text x="553" y="74" text-anchor="middle" class="pill-tag" fill="#ffffff">&lt;/&gt;</text>
+    <text x="574" y="75" class="pill-txt">HTML5</text>
+    <circle cx="660" cy="70" r="3" fill="#E34F26" class="dot" />
+  </g>
+
+  <g class="p d5">
+    <rect x="688" y="50" width="144" height="40" rx="10" class="pill-bg" />
+    <rect x="700" y="60" width="22" height="20" rx="5" fill="#1572B6" />
+    <text x="711" y="74" text-anchor="middle" class="pill-tag" fill="#ffffff">#</text>
+    <text x="732" y="75" class="pill-txt">CSS3</text>
+    <circle cx="818" cy="70" r="3" fill="#38bdf8" class="dot" />
+  </g>
+
+  <!-- Row 2: Frontend & UI -->
+  <text x="32" y="122" class="cat">FRONTEND &amp; UI</text>
+
+  <g class="p d2">
+    <rect x="32" y="134" width="148" height="40" rx="10" class="pill-bg" />
+    <circle cx="54" cy="154" r="9" fill="#0d1117" stroke="#61DAFB" stroke-width="1.8" />
+    <circle cx="54" cy="154" r="2.5" fill="#61DAFB" />
+    <text x="74" y="159" class="pill-txt">React</text>
+    <circle cx="166" cy="154" r="3" fill="#61DAFB" class="dot" />
+  </g>
+
+  <g class="p d3">
+    <rect x="194" y="134" width="148" height="40" rx="10" class="pill-bg" />
+    <circle cx="216" cy="154" r="9.5" fill="#ffffff" />
+    <text x="216" y="158" text-anchor="middle" class="pill-tag" fill="#0d1117">N</text>
+    <text x="236" y="159" class="pill-txt">Next.js</text>
+    <circle cx="328" cy="154" r="3" fill="#e6edf3" class="dot" />
+  </g>
+
+  <g class="p d4">
+    <rect x="356" y="134" width="168" height="40" rx="10" class="pill-bg" />
+    <rect x="368" y="144" width="22" height="20" rx="5" fill="#06B6D4" />
+    <text x="379" y="158" text-anchor="middle" class="pill-tag" fill="#0d1117">TW</text>
+    <text x="400" y="159" class="pill-txt">Tailwind CSS</text>
+    <circle cx="510" cy="154" r="3" fill="#06B6D4" class="dot" />
+  </g>
+
+  <g class="p d5">
+    <rect x="538" y="134" width="174" height="40" rx="10" class="pill-bg" />
+    <rect x="550" y="144" width="22" height="20" rx="5" fill="#A855F7" />
+    <text x="561" y="158" text-anchor="middle" class="pill-tag" fill="#ffffff">FM</text>
+    <text x="582" y="159" class="pill-txt">Framer Motion</text>
+    <circle cx="698" cy="154" r="3" fill="#A855F7" class="dot" />
+  </g>
+
+  <g class="p d1">
+    <rect x="726" y="134" width="142" height="40" rx="10" class="pill-bg" />
+    <rect x="738" y="144" width="22" height="20" rx="5" fill="#F24E1E" />
+    <text x="749" y="158" text-anchor="middle" class="pill-tag" fill="#ffffff">FG</text>
+    <text x="770" y="159" class="pill-txt">Figma</text>
+    <circle cx="854" cy="154" r="3" fill="#F24E1E" class="dot" />
+  </g>
+
+  <!-- Row 3: Backend & Data -->
+  <text x="32" y="206" class="cat">BACKEND, AI &amp; DATA</text>
+
+  <g class="p d1">
+    <rect x="32" y="218" width="152" height="40" rx="10" class="pill-bg" />
+    <rect x="44" y="228" width="22" height="20" rx="5" fill="#339933" />
+    <text x="55" y="242" text-anchor="middle" class="pill-tag" fill="#ffffff">JS</text>
+    <text x="76" y="243" class="pill-txt">Node.js</text>
+    <circle cx="170" cy="238" r="3" fill="#339933" class="dot" />
+  </g>
+
+  <g class="p d2">
+    <rect x="198" y="218" width="152" height="40" rx="10" class="pill-bg" />
+    <rect x="210" y="228" width="22" height="20" rx="5" fill="#30363d" />
+    <text x="221" y="242" text-anchor="middle" class="pill-tag" fill="#e6edf3">EX</text>
+    <text x="242" y="243" class="pill-txt">Express</text>
+    <circle cx="336" cy="238" r="3" fill="#94a3b8" class="dot" />
+  </g>
+
+  <g class="p d3">
+    <rect x="364" y="218" width="164" height="40" rx="10" class="pill-bg" />
+    <rect x="376" y="228" width="22" height="20" rx="5" fill="#4169E1" />
+    <text x="387" y="242" text-anchor="middle" class="pill-tag" fill="#ffffff">PG</text>
+    <text x="408" y="243" class="pill-txt">PostgreSQL</text>
+    <circle cx="514" cy="238" r="3" fill="#60a5fa" class="dot" />
+  </g>
+
+  <g class="p d4">
+    <rect x="542" y="218" width="156" height="40" rx="10" class="pill-bg" />
+    <rect x="554" y="228" width="22" height="20" rx="5" fill="#47A248" />
+    <text x="565" y="242" text-anchor="middle" class="pill-tag" fill="#ffffff">DB</text>
+    <text x="586" y="243" class="pill-txt">MongoDB</text>
+    <circle cx="684" cy="238" r="3" fill="#47A248" class="dot" />
+  </g>
+
+  <g class="p d5">
+    <rect x="712" y="218" width="156" height="40" rx="10" class="pill-bg" />
+    <rect x="724" y="228" width="22" height="20" rx="5" fill="#10A37F" />
+    <text x="735" y="242" text-anchor="middle" class="pill-tag" fill="#ffffff">AI</text>
+    <text x="756" y="243" class="pill-txt">OpenAI API</text>
+    <circle cx="854" cy="238" r="3" fill="#10A37F" class="dot" />
+  </g>
+
+  <!-- Row 4: Cloud & Tooling -->
+  <text x="32" y="290" class="cat">INFRASTRUCTURE &amp; TOOLING</text>
+
+  <g class="p d3">
+    <rect x="32" y="302" width="152" height="36" rx="9" class="pill-bg" />
+    <circle cx="50" cy="320" r="4" fill="#F05032" />
+    <text x="64" y="324" class="pill-txt">Git &amp; GitHub</text>
+  </g>
+
+  <g class="p d4">
+    <rect x="198" y="302" width="144" height="36" rx="9" class="pill-bg" />
+    <circle cx="216" cy="320" r="4" fill="#ffffff" />
+    <text x="230" y="324" class="pill-txt">Vercel</text>
+  </g>
+
+  <g class="p d5">
+    <rect x="356" y="302" width="144" height="36" rx="9" class="pill-bg" />
+    <circle cx="374" cy="320" r="4" fill="#00C7B7" />
+    <text x="388" y="324" class="pill-txt">Netlify</text>
+  </g>
+
+  <g class="p d1">
+    <rect x="514" y="302" width="166" height="36" rx="9" class="pill-bg" />
+    <circle cx="532" cy="320" r="4" fill="#007ACC" />
+    <text x="546" y="324" class="pill-txt">VS Code</text>
+  </g>
+
+  <g class="p d2">
+    <rect x="694" y="302" width="174" height="36" rx="9" class="pill-bg" />
+    <circle cx="712" cy="320" r="4" fill="#CB3837" />
+    <text x="726" y="324" class="pill-txt">NPM &amp; Termux</text>
+  </g>
+</svg>
