@@ -1,0 +1,11 @@
+{
+  "board": ["", "", "", "", "", "", "", "", ""],
+  "status": "playing",
+  "winner": null,
+  "last_player": null,
+  "stats": {
+    "player_wins": 0,
+    "bot_wins": 0,
+    "draws": 0
+  }
+}
