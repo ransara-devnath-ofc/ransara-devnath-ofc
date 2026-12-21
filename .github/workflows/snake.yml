@@ -1,34 +1,38 @@
-name: Generate Snake Graph
+name: Generate Contribution Snake
 
 on:
   schedule:
-    # හැමදාම රෑ 12ට ඔටෝ run වෙන්න
+    # Runs daily at 00:00 UTC (05:30 SLST)
     - cron: "0 0 * * *"
   workflow_dispatch:
   push:
     branches:
-    - main
+      - main
+
+concurrency:
+  group: contribution-snake-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   generate:
+    name: Build & Publish Neon Snake SVGs
     permissions:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
     steps:
-      - name: Generate Snake graph
+      - name: Generate dark and light neon contribution snake graphs
         uses: Platane/snk@v3
         with:
           github_user_name: ransara-devnath-ofc
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#bb9af7&color_dots=#1a1b26,#16161e,#7aa2f7,#7dcfff,#bb9af7
+            dist/github-contribution-grid-snake.svg?color_snake=#7c3aed&color_dots=#ebedf0,#ddd6fe,#c4b5fd,#a78bfa,#7c3aed
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#38bdf8&color_dots=#161b22,#2e1065,#581c87,#9333ea,#c084fc
         env:
-          # ඔයා හදපු අලුත් Secret එක මෙතනින් call කරනවා
           GITHUB_TOKEN: ${{ secrets.SNAKE_TOKEN }}
 
-      - name: Push to output branch
+      - name: Deploy generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4.0.0
         with:
           target_branch: output
